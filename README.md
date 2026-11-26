@@ -16,7 +16,7 @@ Proficient:
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="65" height="65" alt="Python" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="65" height="65" alt="C" />
 
 Learning:
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="65" height="65" alt="Java" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="65" height="65" alt="C++" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="65" height="65" alt="JavaScript" /> <img src="<img alt="Rust" src="https://github.com/user-attachments/assets/994f028d-8c0a-42bd-ad8b-4b30b9bdae2d" width="65" height="65"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="65" height="65" alt="Java" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="65" height="65" alt="C++" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="65" height="65" alt="JavaScript" /> <img width="65" height="65" alt="Rust" src="https://github.com/user-attachments/assets/d4cf4ea6-a9eb-47b4-8ad3-1d7177357ea1" />
 
 <strong>Rehan@Rehan</strong> <strong>MINGW64</strong> /c/thisisrehan1/aboutme
 $ echo $SOCIALS
